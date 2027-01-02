@@ -12,7 +12,7 @@ class Solution {
                 int l = j + 1;
                 int r = n - 1;
                 while(l < r){
-                    long sum = (long) nums[i] + nums[j] + nums[l] + nums[r];
+                    long sum = 0L + nums[i] + nums[j] + nums[l] + nums[r];
                     if(sum < target) l++;
                     else if(sum > target) r--;
                     else{
